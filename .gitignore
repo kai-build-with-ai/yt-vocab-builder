@@ -1,0 +1,15 @@
+# 個人學習資料（執行後產生，不上傳）
+單字總庫.xlsx
+單字整理表/
+每日複習/
+系統檔案/待處理字幕/
+系統檔案/processed_videos.csv
+系統檔案/_cloud/
+note*.json
+!examples/*.json
+
+# 系統檔
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
